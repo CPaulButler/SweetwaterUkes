@@ -1,49 +1,35 @@
-{t: O Holy Night-rev 11-20-2026}
+{t: O Holy Night-rev 11-30-2026}
 {subtitle: Song:  Original Poem: Placide Cappeau; Song: Adolphe Adam (1847); English Lyrics: John Sullivan Dwight}
-
-{define C#7 frets 1 1 1 2}
-{define F#m frets 2 1 2 0}
+{define: F# frets 3 1 2 1 fingers 3 1 2 1}  
 {comment: Tempo: 95  /  Time: 4/4 with Strum: see verses}
 
 {comment Intro - <b><i>Two strums per 4 beats (d- -- d- --)</i></b>}
-[D]    [D]
+[G]     [G]
 
 {comment Verse 1 - <b><i>Two strums per 4 beats (d- -- d- --)</i></b>}
-[D] O holy night, the [G] stars are brightly [D] shining;
-It is the night of the [A7] dear Savior’s [D] birth.
-[D] Long lay the world in [G] sin and error [D] pining,
-Till He ap-[F#m]peared and the [C#7] soul felt its [F#m] worth.
-A [A7] thrill of hope, the [D] weary soul rejoices,
-For [A7] yonder breaks a [D] new and glorious morn.
+[G] O holy night, the [C] stars are brightly [G] shining;
+It is the night of the [D7] dear Savior’s [G] birth.
+[G] Long lay the world in [C] sin and error [G] pining,
+Till He ap-[Bm]peared and the [F#] soul felt its [Bm] worth.
+A [D7] thrill of hope, the [G] weary soul rejoices,
+For [D7] yonder breaks a [G] new and glorious morn.
 
 {comment Chorus 1}
-[Bm] Fall on your [F#m] knees, O [Em] hear the angel [Bm] voices!
-O [D] ni-[A7]ght di-[D]-vine,[G]  <b>'</b>  O [D] night [A7] when Christ was [D] born!
-O [A7] night,   O [D] ho-[G]oo-ly [D] night [A7]  <b>'</b>  O night di-[D]vine!
+[Em] Fall on your [Bm] knees, O [Am] hear the angel [Em] voices!
+O [G] ni-[D7]ght di-[G]-vine,[C] ’ O [G] night [D7] when Christ was [G] born!
+O [D7] night, O [G] ho-[C]oo-ly [G] night [D7] ’ O night di-[G]vine!
 
-{comment Verse 2 - <b><i>Down strums (d- d- d- d-)</i></b>}
-[D] Led by the light of [G] faith serenely [D] beaming,
-With glowing hearts by His [A7] cradle we [D] stand.
-[D] So led by light of a [G] star sweetly [D] gleaming,
-Here came the [F#m] wise men from [C#7] Orient [F#m] land.
-The [A7] King of kings lay [D] thus in lowly manger,
-In [A7] all our trials [D] born to be our friend!
+{comment Verse 2 - <b><i>Strum (d- du du du)</i></b>}
+[G] Truly He taught us to [C] love one a-[G]nother;
+His law is love and His [D7] Gospel is [G] peace.
+[G] Chains shall He break for the [C] slave is our [G] brother
+And in His [Bm] Name all op[F#] pression shall [Bm] cease.
+Sweet [D7] hymns of joy in [G] grateful chorus raise we,
+Let [D7] all within us [G] praise His holy Name!
 
 {comment Chorus 2}
-[Bm] Fall on your [F#m] knees, O [Em] hear the angel [Bm] voices!
-O [D] ni-[A7]ght di-[D]-vine,[G]  <b>'</b>  O [D] night [A7] when Christ was [D] born!
-O [A7] night,   O [D] ho-[G]oo-ly [D] night [A7]  <b>'</b>  O night di-[D]vine!
+[Em] Fall on your [Bm] knees, O [Am] hear the angel [Em] voices!
+O [G] ni-[D7]ght di-[G]-vine,[C] ’ O [G] night [D7] when Christ was [G] born!
+O [D7] night, O [G] ho-[C]oo-ly [G] night [D7] ’ O night di-[G]vine! [G]/(hold)
 
-{comment Verse 3- <b><i>Strum (d- du du du)</i></b>}
-[D] Truly He taught us to [G] love one a-[D]nother;
-His law is love and His [A7] Gospel is [D] peace.
-[D] Chains shall He break for the [G] slave is our [D] brother
-And in His [F#m] Name all op[C#7] pression shall [F#m] cease.
-Sweet [A7] hymns of joy in [D] grateful chorus raise we,
-Let [A7] all within us [D] praise His holy Name!
-
-{comment Chorus 3}
-[Bm] Fall on your [F#m] knees, O [Em] hear the angel [Bm] voices!
-O [D] ni-[A7]ght di-[D]-vine,[G]  <b>'</b>  O [D] night [A7] when Christ was [D] born!
-O [A7] night,   O [D] ho-[G]oo-ly [D] night [A7]  <b>'</b>  O night di-[D]vine!  [D][*/(hold)]
 <b>*** END ***</b>
