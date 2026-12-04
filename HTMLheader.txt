@@ -542,10 +542,6 @@
         </div>
         <ul class="events-list">
           <li class="event-item">
-            <div class="event-name"><strong>Last Practice with microphones</strong> at Tuscan Village </div>
-            <div class="event-details">Thursday, December 3<br>2:00 PM - 5:00 PM</div>
-          </li>
-          <li class="event-item">
             <div class="event-name"><strong>Performance!</strong> Sweetwater Clubhouse - Cocoa with Santa</div>
             <div class="event-details">Sunday, December 6, 2026<br>11:00 AM - 12:00 PM<br>Set up: 10:00 AM<br><a href="https://www.google.com/maps/search/17922+Sweetwater+Club+Circle,+Austin+Tx?entry=gmail&amp;source=g">17922 Sweetwater Club Circle, Austin, TX</a><br>Kid-friendly program during Cocoa with Santa; covered outdoor patio.</div>
           </li>
