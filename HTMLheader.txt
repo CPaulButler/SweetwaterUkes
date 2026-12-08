@@ -548,7 +548,7 @@
           </li>
         </ul>
         <figure class="events-panel-image">
-          <img src="assets/XMAS%20Performance%20with%20Grinch.jpg" alt="Group">
+          <img src="assets/XMas%20Performance%20with%20Grinch.jpg" alt="Group">
         </figure>
       </aside>
       <section class="archive-card">
