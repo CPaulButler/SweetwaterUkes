@@ -30,6 +30,7 @@ jobs:
 
       - name: Install genlist-butler with pipx
         run: |
+          export PIPX_HOME="$HOME/.local/pipx"
           python -m pip install --user pipx
           python -m pipx install genlist-butler
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
